@@ -265,6 +265,7 @@ footer .hand{font-size:24px;color:var(--rose)}
   <a href="#countdown">倒计时</a>
   <a href="#photos">照片墙</a>
   <a href="#games">小游戏</a>
+  <a href="#care">不舒服的时候</a>
   <a href="#private">私人空间</a>
 </nav>
 
@@ -418,6 +419,121 @@ footer .hand{font-size:24px;color:var(--rose)}
     </div>
     <p class="g-msg" id="heartMsg"></p>
   </div>
+</section>
+
+<section id="care">
+  <div class="sec-head">
+    <div class="heart">♥</div>
+    <h2>妞妞不舒服的时候</h2>
+  </div>
+  <p class="care-sub">知道你能照顾好自己 你是个成熟的小猪</p>
+
+<style>
+#care .care-sub{text-align:center;color:#2e7d6b;font-size:14px;margin:-6px 0 20px}
+.care-cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:18px}
+.care-card{background:#fff;border:2px solid #a8d8c8;border-radius:18px;padding:18px 6px;text-align:center;cursor:pointer;box-shadow:0 4px 14px rgba(11,110,140,.12)}
+.care-ico{font-size:30px;display:block;margin-bottom:8px}
+.care-t{font-size:16px;font-weight:700;color:#0b6e8c}
+.care-d{font-size:12px;color:#2e7d6b;margin-top:4px}
+.care-card.on{background:linear-gradient(135deg,#0b6e8c,#159a6c);border-color:#0b6e8c}
+.care-card.on .care-t,.care-card.on .care-d{color:#fff}
+.care-panel{display:none;background:rgba(255,255,255,.92);border-radius:20px;padding:22px 20px;box-shadow:0 6px 24px rgba(11,110,140,.14);line-height:1.75;font-size:15px;color:#123f3c;text-align:left}
+.care-panel.on{display:block}
+.care-panel h2{font-size:19px;color:#0b6e8c;margin-bottom:12px}
+.care-panel h3{font-size:16px;color:#0a5c46;margin:18px 0 6px}
+.care-panel ul{padding-left:20px}
+.care-panel li{margin:4px 0}
+.care-panel b{color:#0a5c46}
+#care-tired{text-align:center;padding:90px 10px}
+.care-big{font-size:44px;font-weight:800;color:#0b6e8c;letter-spacing:4px}
+.care-foot{text-align:center;color:#2e7d6b;font-size:13px;margin-top:24px}
+</style>
+<div class="care-cards">
+<div class="care-card on" data-p="care-cold"><span class="care-ico">🤒</span><div class="care-t">感冒难受</div><div class="care-d">吃药 · 处理</div></div>
+<div class="care-card" data-p="care-period"><span class="care-ico">🌸</span><div class="care-t">生理期</div><div class="care-d">舒服一点</div></div>
+<div class="care-card" data-p="care-tired"><span class="care-ico">😴</span><div class="care-t" style="font-size:14px">心情不悦 · 疲惫</div><div class="care-d">累了</div></div>
+</div>
+
+<section class="care-panel on" id="care-cold">
+<h2>🤒 感冒难受怎么办</h2>
+<h3>先量体温</h3>
+<ul>
+<li><b>38.5℃以下</b>：先不用退烧药。多喝温水、休息、物理降温（温水擦额头脖子腋下），盖被子别捂太厚。</li>
+<li><b>38.5℃以上，或头痛浑身酸痛难受</b>：吃退烧止痛药，二选一——<b>对乙酰氨基酚</b>（泰诺林）或<b>布洛芬</b>（芬必得/美林）。</li>
+<li><b>宿舍常备</b>：体温计、退烧药、退烧贴、口罩放床头抽屉/书桌一格，半夜难受伸手就够得着，不用下床翻箱子。额头贴退烧贴降温舒服点，但不能代替退烧药。</li>
+</ul>
+<h3>退烧药怎么吃（看清，别吃错）</h3>
+<ul>
+<li><b>对乙酰氨基酚</b>：成人一次0.3–0.6g，每4–6小时一次，<b>24小时不超过2g</b>（肝不好更要少）。</li>
+<li><b>布洛芬</b>：成人一次0.2–0.4g，每6–8小时一次，<b>24小时不超过1.2g</b>，饭后吃，胃不好慎用。</li>
+<li><b>两种只吃一种</b>，不要叠加、不要交替乱吃。</li>
+<li><b>最重要</b>：复方感冒药（感康、快克、白加黑、999感冒灵等）大多含对乙酰氨基酚。吃了复方感冒药就<b>不要再吃对乙酰氨基酚</b>，叠加会伤肝。吃任何药前先看成分表。</li>
+<li>退烧药只是让你舒服点，不治感冒本身，体温降了别马上洗澡吹风。</li>
+</ul>
+<h3>对症处理</h3>
+<ul>
+<li><b>鼻塞流涕</b>：生理盐水喷鼻/洗鼻最安全；多喝热水、热毛巾敷鼻子。鼻塞严重可短期用含伪麻黄碱的感冒药，但高血压、心脏不好别用，连用别超3天。</li>
+<li><b>咽痛</b>：温盐水漱口、含润喉糖、蜂蜜温水（1岁以下禁用，你可以喝）。少说话，忌辛辣。</li>
+<li><b>干咳无痰</b>：蜂蜜水、多喝水；咳得睡不着可吃右美沙芬类止咳药（看说明书）。</li>
+<li><b>咳嗽有痰</b>：别吃强力止咳药压着痰出不来；多喝水稀释痰液，可用氨溴索/乙酰半胱氨酸化痰。痰黄绿、带血要就医。</li>
+<li><b>流感样</b>（突然高热39℃+、浑身酸痛、乏力明显）：可能是流感，48小时内就医，医生可能开奥司他韦，越早越好。</li>
+</ul>
+<h3>在宿舍怎么吃喝</h3>
+<ul>
+<li>✅ <b>热水壶装满</b>放床边，一天喝1.5–2L温水，少量多次，不用总下床接水。</li>
+<li>✅ <b>食堂清淡的</b>：白粥、小米粥、清汤面、鸡蛋羹、馄饨、蔬菜汤。起不来就点外卖选粥面送到宿舍楼下，别点麻辣烫炸鸡。</li>
+<li>✅ 没胃口别硬吃，但要保证喝水和一点主食，吃药前垫点东西别空腹。</li>
+<li>❌ 忌酒（吃药期间绝对不能喝）、忌辛辣油腻、忌冰饮、忌浓茶咖啡（影响休息）。</li>
+<li>❌ 别乱吃抗生素：普通感冒是病毒，抗生素没用，还伤身。医生确诊细菌感染才吃。</li>
+</ul>
+<h3>宿舍休息和防护</h3>
+<ul>
+<li>睡觉是最好的药。拉上床帘睡，手机少看，课能请假就请假，别硬撑去实验室。</li>
+<li><b>开窗通风</b>：每天开窗几次换气，空气不流通好得慢。</li>
+<li><b>戴口罩</b>：下床走动、出门取外卖时戴上，咳嗽打喷嚏捂住，纸巾扔自己垃圾袋，用过的口罩别乱放。</li>
+</ul>
+<h3>半夜发烧怎么办</h3>
+<ul>
+<li>先量体温：38.5℃以上吃床头备好的退烧药，贴退烧贴，喝几口温水，盖好被子。</li>
+</ul>
+</section>
+
+<section class="care-panel" id="care-period">
+<h2>🌸 生理期，让自己舒服一点</h2>
+<h3>痛经怎么办（宿舍版）</h3>
+<ul>
+<li><b>热敷</b>：热水袋灌热水（宿舍热水壶烧）或暖宝宝敷小腹，隔衣服防烫伤，腰酸就敷后腰。热水袋、暖宝宝、止痛药提前囤在床头抽屉，来之前就备好。</li>
+<li><b>止痛药提前吃</b>：布洛芬0.2–0.4g，<b>刚开始痛、甚至预感要痛时就吃</b>，别等痛到打滚再吃，提前吃效果好得多。饭后吃，间隔6–8小时，24小时不超1.2g。宿舍没药就外卖买布洛芬送到楼下，别硬扛。</li>
+<li>对乙酰氨基酚也可以，但痛经布洛芬效果更好。胃不好、哮喘、过敏先问医生。</li>
+<li><b>红糖水</b>：热水壶烧水冲红糖/生姜红枣，抱着杯子慢慢喝暖身补水，但别指望止痛，痛还是吃药。</li>
+</ul>
+<h3>保暖</h3>
+<ul><li>小腹、腰、脚别受凉，不穿露脐装，不坐宿舍凉地板，空调房盖个小毯子，穿袜子睡觉脚暖和些。</li></ul>
+<h3>在宿舍怎么吃</h3>
+<ul>
+<li>✅ <b>食堂温热的</b>：热粥、热汤面、馄饨、鸡蛋、瘦肉、菠菜，补铁补血。起不来点外卖，备注别放辣。</li>
+<li>✅ 热水壶多喝温水，量多时更要补水。</li>
+<li>❌ 少冰饮冰淇淋、少辣、少咖啡因（咖啡、浓茶、奶茶会加重痛经和焦虑）、少酒。</li>
+<li>❌ 别节食，生理期饿着更难受更痛。</li>
+</ul>
+<h3>休息姿势和活动</h3>
+<ul>
+<li><b>床上躺</b>：侧卧抱枕头、膝盖微弯，或平躺膝下垫个枕头，小腹放松些；热水袋放小腹上，拉上床帘睡一觉。</li>
+<li><b>别久坐自习</b>：图书馆/实验室坐久了小腹坠痛更明显，每40分钟起来走走、活动腰，痛得厉害就回宿舍躺，别硬撑。</li>
+<li>轻运动可以：宿舍楼下散步、拉伸，反而缓解痛经。避免剧烈运动、卷腹、长跑，量大的前两天以休息为主，体育课请假就请假。</li>
+<li>早睡，别熬夜，生理期熬夜痛得更厉害。</li>
+</ul>
+<h3>情绪</h3>
+<ul><li>烦躁想哭都正常，激素的事，不是你的错。想吃甜的就吃一点，想躺就躺。</li></ul>
+</section>
+
+<section class="care-panel" id="care-tired" aria-label="心情不悦 · 疲惫">
+<div class="care-big">找于佳煜即可</div>
+</section>
+
+
+<p class="care-foot">—— 于佳煜</p>
+<p style="text-align:center;color:#2e7d6b;font-size:12px;margin-top:6px">望一切顺利 那就可以照顾你了</p>
 </section>
 
 <section id="private">
@@ -991,6 +1107,18 @@ var lbIdx=0;
 
 tickCountdown();
 setInterval(tickCountdown,1000);
+</script>
+
+<script>
+document.querySelectorAll('.care-card').forEach(function(c){
+c.addEventListener('click',function(){
+document.querySelectorAll('.care-card').forEach(function(x){x.classList.remove('on')});
+document.querySelectorAll('.care-panel').forEach(function(x){x.classList.remove('on')});
+c.classList.add('on');
+document.getElementById(c.dataset.p).classList.add('on');
+document.getElementById('care').scrollIntoView({behavior:'smooth'});
+});
+});
 </script>
 </body>
 </html>
